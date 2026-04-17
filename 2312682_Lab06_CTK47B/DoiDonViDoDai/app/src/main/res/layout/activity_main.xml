@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- Hàng nhập liệu: EditText + Spinner -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <EditText
+            android:id="@+id/txtNumber"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ems="10"
+            android:paddingTop="50dp"
+            android:hint="@string/textbox_hint"
+            android:inputType="numberDecimal"
+            android:textColor="@color/black"
+            android:textSize="18sp"/>
+
+        <Spinner
+            android:id="@+id/spnUnit"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:layout_weight="1"/>
+    </LinearLayout>
+
+    <!-- Thanh tiêu đề "Tương đương với" -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/label_equivalent"
+        android:background="#DAA520"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:padding="8dp"
+        android:textSize="16sp"/>
+
+    <!-- Bảng kết quả -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TableLayout
+            android:id="@+id/tableResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="4dp">
+
+            <!-- USD Row -->
+            <TableRow android:padding="4dp">
+                <TextView
+                    android:id="@+id/lblHaily"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:textSize="16sp"
+                    android:padding="6dp"
+                    android:textColor="@color/black"
+                    android:text="0"/>
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/haily_name"
+                    android:padding="6dp"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"/>
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <TextView
+                    android:id="@+id/lblDam"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:textSize="16sp"
+                    android:textColor="@color/black"
+                    android:padding="6dp"
+                    android:text="0"/>
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/dam_name"
+                    android:padding="6dp"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"/>
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <TextView
+                    android:id="@+id/lblKm"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:textSize="16sp"
+                    android:padding="6dp"
+                    android:textColor="@color/black"
+                    android:text="0"/>
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/km_name"
+                    android:padding="6dp"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"/>
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <TextView
+                    android:id="@+id/lblLy"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:textSize="16sp"
+                    android:padding="6dp"
+                    android:textColor="@color/black"
+                    android:text="0"/>
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/ly_name"
+                    android:padding="6dp"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"/>
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <TextView
+                    android:id="@+id/lblMet"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:textSize="16sp"
+                    android:padding="6dp"
+                    android:textColor="@color/black"
+                    android:text="0"/>
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/met_name"
+                    android:padding="6dp"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"/>
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <TextView
+                    android:id="@+id/lblYard"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:textSize="16sp"
+                    android:padding="6dp"
+                    android:textColor="@color/black"
+                    android:text="0"/>
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/yard_name"
+                    android:padding="6dp"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"/>
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <TextView
+                    android:id="@+id/lblFoot"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:textSize="16sp"
+                    android:textColor="@color/black"
+                    android:padding="6dp"
+                    android:text="0"/>
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/foot_name"
+                    android:padding="6dp"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"/>
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <TextView
+                    android:id="@+id/lblInch"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:textSize="16sp"
+                    android:textColor="@color/black"
+                    android:padding="6dp"
+                    android:text="0"/>
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/inch_name"
+                    android:padding="6dp"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"/>
+            </TableRow>
+
+        </TableLayout>
+    </ScrollView>
+
+</LinearLayout>

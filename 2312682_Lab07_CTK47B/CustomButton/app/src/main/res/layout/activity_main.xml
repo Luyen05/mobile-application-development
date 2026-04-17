@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#EEEEEE"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Custom Button"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:textColor="#1565C0"
+        android:gravity="center"
+        android:paddingBottom="12dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Selectors"
+            android:gravity="center"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Shapes+Selectors"
+            android:gravity="center"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+    <!-- Row 1 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp">
+
+        <Button
+            android:id="@+id/btnColoredSelector"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_margin="6dp"
+            android:text="COLORED SELECTOR"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:backgroundTint="@null"
+            android:background="@drawable/btn_colored_selector"/>
+
+        <Button
+            android:id="@+id/btnRoundShape"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_margin="6dp"
+            android:text="ROUND SHAPE"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:backgroundTint="@null"
+            android:background="@drawable/btn_round_shape"/>
+    </LinearLayout>
+
+    <!-- Row 2 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="4dp">
+
+        <Button
+            android:id="@+id/btnDisabled"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_margin="6dp"
+            android:text="COLOR SELECTOR&#10;DISABLED"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:enabled="false"
+            android:backgroundTint="@null"
+            android:background="@drawable/btn_color_selector_disabled"/>
+
+        <Button
+            android:id="@+id/btnGradient"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_margin="6dp"
+            android:text="SHAPE WITH GRADIENT"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:backgroundTint="@null"
+            android:background="@drawable/btn_shape_gradient"/>
+    </LinearLayout>
+
+    <!-- Row 3: emoji nhỏ bên trái + SELECTOR SHAPE bên phải -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="4dp"
+        android:gravity="center_vertical">
+
+        <Button
+            android:id="@+id/btnEmojiLeft"
+            android:layout_width="55dp"
+            android:layout_height="55dp"
+            android:layout_margin="6dp"
+            android:text="😊"
+            android:textSize="22sp"
+            android:backgroundTint="@null"
+            android:background="@null"/>
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1"/>
+
+        <Button
+            android:id="@+id/btnSelectorShape"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_margin="6dp"
+            android:text="SELECTOR SHAPE"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:backgroundTint="@null"
+            android:background="@drawable/btn_selector_shape"/>
+    </LinearLayout>
+
+    <!-- Row 4: emoji to bên trái + emoji nhỏ bên phải -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="4dp"
+        android:gravity="center_vertical">
+
+        <Button
+            android:id="@+id/btnEmojiLeft2"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="6dp"
+            android:text="😊"
+            android:textSize="28sp"
+            android:backgroundTint="@null"
+            android:background="@drawable/btn_emoji_selector"/>
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1"/>
+
+        <Button
+            android:id="@+id/btnEmojiRight"
+            android:layout_width="55dp"
+            android:layout_height="55dp"
+            android:layout_margin="6dp"
+            android:text="😊"
+            android:textSize="22sp"
+            android:backgroundTint="@null"
+            android:background="@drawable/btn_emoji_selector"/>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <!-- TOAST + DIALOG -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="8dp">
+
+        <Button
+            android:id="@+id/btnToast"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_margin="8dp"
+            android:text="TOAST"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="@null"
+            android:background="@drawable/btn_blue_gradient"/>
+
+        <Button
+            android:id="@+id/btnDialog"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_margin="8dp"
+            android:text="DIALOG"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="@null"
+            android:background="@drawable/btn_blue_gradient"/>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Made by Ha Luyen"
+        android:gravity="center"
+        android:textSize="12sp"
+        android:textColor="#757575"/>
+
+</LinearLayout>

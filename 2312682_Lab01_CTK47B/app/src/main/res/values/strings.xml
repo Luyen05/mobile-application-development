@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="result">Kết quả</string>
+    <string name="plus">+</string>
+    <string name="min">-</string>
+    <string name="mul">*</string>
+    <string name="div">/</string>
+    <string name="chiadu">%</string>
+
+
+</resources>
